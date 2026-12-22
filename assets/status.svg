@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="146" viewBox="0 0 760 146">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}.t{font-size:13px;fill:#9198a1}.b{font-weight:600;fill:#e6edf3}</style>
+<rect width="760" height="146" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="30" y="40" font-size="17" font-weight="600">Last verification: 466 of 755 sites working</text>
+<text x="730" y="40" font-size="13" text-anchor="end" class="t">2026-12-22</text>
+<clipPath id="c"><rect x="30" y="62" width="700" height="22" rx="6"/></clipPath>
+<g clip-path="url(#c)"><rect x="30" y="62" width="700" height="22" fill="#30363d"/><rect x="30.0" y="62" width="432.1" height="22" fill="#2ea043"/><rect x="462.1" y="62" width="167.8" height="22" fill="#d29922"/><rect x="629.9" y="62" width="100.1" height="22" fill="#da3633"/><rect x="730.0" y="62" width="0.0" height="22" fill="#8957e5"/></g>
+<g transform="translate(30,112)"><rect width="12" height="12" rx="3" fill="#2ea043"/><text x="20" y="11" class="t">Working <tspan class="b">466</tspan></text></g><g transform="translate(165,112)"><rect width="12" height="12" rx="3" fill="#d29922"/><text x="20" y="11" class="t">Blocked from runner <tspan class="b">181</tspan></text></g><g transform="translate(389,112)"><rect width="12" height="12" rx="3" fill="#da3633"/><text x="20" y="11" class="t">Broken <tspan class="b">108</tspan></text></g><g transform="translate(516,112)"><rect width="12" height="12" rx="3" fill="#8957e5"/><text x="20" y="11" class="t">False positive <tspan class="b">0</tspan></text></g>
+</svg>

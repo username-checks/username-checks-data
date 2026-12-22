@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#13233f"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#2f81f7"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .pill { font-size: 17px; fill: #c9d1d9; font-weight: 500; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#dots)"/>
+
+  <!-- Mark: an @ in a rounded tile with a check badge -->
+  <g transform="translate(96,80)">
+    <rect width="160" height="160" rx="36" fill="url(#mark)"/>
+    <text x="80" y="114" font-size="104" font-weight="700" fill="#ffffff" text-anchor="middle">@</text>
+    <circle cx="146" cy="146" r="30" fill="#0b1220"/>
+    <circle cx="146" cy="146" r="24" fill="#3fb950"/>
+    <path d="M134 146 l8 8 l16 -17" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="316" y="140" font-size="54" font-weight="700" fill="#f0f6fc">username-checks-data</text>
+  <text x="318" y="184" font-size="23" fill="#9fb0c7">Maintained, tested username detection rules for 755 websites</text>
+
+  <g transform="translate(318,212)">
+    <rect width="168" height="40" rx="20" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+    <circle cx="22" cy="20" r="5" fill="#3fb950"/>
+    <text x="36" y="26" class="pill">Tested weekly</text>
+
+    <rect x="182" width="258" height="40" rx="20" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+    <circle cx="204" cy="20" r="5" fill="#2f81f7"/>
+    <text x="218" y="26" class="pill">WhatsMyName format</text>
+
+    <rect x="454" width="170" height="40" rx="20" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+    <circle cx="476" cy="20" r="5" fill="#d29922"/>
+    <text x="490" y="26" class="pill">CC BY-SA 4.0</text>
+  </g>
+</svg>

@@ -118,6 +118,43 @@ ${list('broken')}
 
 ${list('blocked')}
 `
+const summary = { sites: results.length, ...Object.fromEntries(['working', 'blocked', 'broken', 'false_positive'].map((v) => [v, by(v).length])) }
 writeFileSync('REPORT.md', report)
-writeFileSync('results.json', JSON.stringify({ date, results }, null, 1) + '\n')
-console.log(Object.fromEntries(['working', 'blocked', 'broken', 'false_positive'].map((v) => [v, by(v).length])))
+writeFileSync('results.json', JSON.stringify({ date, summary, results }, null, 1) + '\n')
+writeFileSync('assets/status.svg', statusSvg(date, summary))
+console.log(summary)
+
+// The chart at the top of the README: one stacked bar, redrawn every run
+function statusSvg(date, s) {
+  const parts = [
+    ['Working', s.working, '#2ea043'],
+    ['Blocked from runner', s.blocked, '#d29922'],
+    ['Broken', s.broken, '#da3633'],
+    ['False positive', s.false_positive, '#8957e5'],
+  ]
+  const W = 760, x0 = 30, barW = W - 60
+  let x = x0
+  const bars = parts.map(([, n, c]) => {
+    const w = (n / s.sites) * barW
+    const r = `<rect x="${x.toFixed(1)}" y="62" width="${w.toFixed(1)}" height="22" fill="${c}"/>`
+    x += w
+    return r
+  }).join('')
+  let lx = x0 // legend items placed by an estimated text width (about 7.5px per character at 13px)
+  const legend = parts.map(([label, n, c]) => {
+    const g = `<g transform="translate(${lx.toFixed(0)},112)"><rect width="12" height="12" rx="3" fill="${c}"/>` +
+      `<text x="20" y="11" class="t">${label} <tspan class="b">${n}</tspan></text></g>`
+    lx += 20 + `${label} ${n}`.length * 7.5 + 32
+    return g
+  }).join('')
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="146" viewBox="0 0 ${W} 146">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}.t{font-size:13px;fill:#9198a1}.b{font-weight:600;fill:#e6edf3}</style>
+<rect width="${W}" height="146" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="${x0}" y="40" font-size="17" font-weight="600">Last verification: ${s.working} of ${s.sites} sites working</text>
+<text x="${W - 30}" y="40" font-size="13" text-anchor="end" class="t">${date}</text>
+<clipPath id="c"><rect x="${x0}" y="62" width="${barW}" height="22" rx="6"/></clipPath>
+<g clip-path="url(#c)"><rect x="${x0}" y="62" width="${barW}" height="22" fill="#30363d"/>${bars}</g>
+${legend}
+</svg>
+`
+}
