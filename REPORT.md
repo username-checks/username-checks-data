@@ -1,0 +1,313 @@
+# Verification report, 2026-12-22
+
+Tested 755 sites from a GitHub Actions runner. Each site was checked with up to two
+known accounts from its `known` list and one invented username.
+
+| Result | Sites | Meaning |
+|---|---|---|
+| Working | 466 | a known account was found and the invented name was not |
+| Blocked | 181 | the site refused every request from this network (403, 429, timeout). The rule may still work elsewhere |
+| Broken | 108 | the site answered but no known account was found. The rule or the known accounts need fixing |
+| False positive | 0 | the invented username was reported as found. Do not trust this rule |
+
+One run from one network is not a verdict. Sites block data-centre addresses, rate limit and time out,
+and results change from run to run. Nothing is removed from the data on the strength of a single report.
+
+## False positives
+
+- none
+
+## Broken
+
+- 247sports
+- 7cup
+- AdmireMe.VIP
+- Alura
+- appian Community
+- Arch Linux GitLab
+- Bandcamp
+- Bentbox
+- cafecito
+- Cameo
+- championat
+- codementor
+- Community Adobe
+- cowboys4angels
+- Donatik
+- Dota2.ru
+- Evolution CMS
+- Facebook
+- FanCentro
+- Federated.press (Mastodon Instance)
+- Foursquare
+- FriendFinder-X
+- Game Jolt
+- Giphy (Channel)
+- GNOME (GitLab)
+- GoodReads
+- grandprof
+- Hashnode
+- Home Design 3D
+- HomeDesign3D
+- Houzz
+- igromania
+- ImageShack
+- Instagram
+- Kongregate
+- Last.fm
+- livemaster.ru
+- Lor.sh (Mastodon Instance)
+- Magix
+- Maroc_nl
+- Mastodon-meow.social
+- Mastodon-mstdn.io
+- Mastodon-social_tchncs
+- Mastodon-Toot.Community
+- Mastodon.online
+- Mastodonbooks.net (Mastodon Instance)
+- metacritic
+- mintme
+- Mix
+- Mixi
+- Musician.social (Mastodon Instance)
+- musictraveler
+- MYM
+- naija_planet
+- newmeet
+- NotABug
+- OP.GG
+- palnet
+- Parler
+- Peoople (Creator)
+- Peoople (Influencer)
+- Peoople (Star)
+- Peoople (Unicorn)
+- Periscope
+- Pillowfort
+- pixelfed.social
+- Plurk
+- Polarsteps
+- Polchat.pl
+- Poll Everywhere
+- polygon
+- popl
+- pypi
+- Scribd (Document)
+- Seneporno
+- setlist.fm
+- Shesfreaky
+- Slideshare
+- SmashRun
+- sofurry
+- Subscribestar
+- Tappy
+- Taringa
+- taskrabbit
+- Teamtreehouse
+- Teespring
+- Teknik
+- Thetattooforum
+- thoughts
+- TRAKTRAIN
+- Ultras Diary
+- utip.io
+- Uwumarket
+- vapenews
+- VIEWBUG
+- VK
+- Warmerise
+- Watchmyfeed
+- waytohey
+- wego
+- Wikimapia
+- Wowhead
+- Xakep.ru
+- Xing
+- Yahoo! JAPAN Auction
+- yapishu
+- Zenn
+- Чатовка.net
+
+## Blocked from this runner
+
+- ACF
+- adultism
+- ADVFN
+- Anime-Planet
+- Apex Legends
+- ArmorGames
+- asciinema
+- babepedia
+- BabyPips
+- bblog_ru
+- bdsmsingles
+- Beacons
+- Behance
+- biolink
+- Blogspot
+- Bookcrossing
+- Booknode
+- Booth
+- Cent
+- Chyoa
+- Cloudflare
+- CodePen
+- CodeSandbox
+- COLOURlovers
+- coroflot
+- Cults3D
+- darudar
+- Demotywatory
+- depop
+- Designspriation
+- DeviantArt
+- DFG
+- Digitalspy
+- diigo
+- Discogs
+- Dojoverse
+- DRIVE2.RU
+- Droners
+- eBay
+- ebay_stores
+- Etsy
+- Faktopedia
+- Fandom
+- Filmot Channel Search
+- Filmot Unlisted Videos
+- Fiverr
+- Flightradar24
+- Fodors Forum
+- Folkd
+- Fortnite Tracker
+- fotka
+- Freelancehunt (Employer)
+- Freelancehunt (Freelancer)
+- FriendFinder
+- Fur Affinity
+- Gamer DVR
+- Gamespot
+- GDBrowser
+- Genius (Artist)
+- Genius (User)
+- Google Scholar
+- Greasy Fork
+- hackrocks
+- Hackster
+- Hanime
+- Heylink
+- HubPages
+- iMGSRC.RU
+- Immunefi
+- Independent academia
+- Instagram (Imginn)
+- JapanDict
+- jeja.pl
+- Jeuxvideo
+- Joe Monster
+- JSFiddle
+- Kickstarter
+- Letterboxd
+- LibraryThing
+- Libretooth.gr (Mastodon Instance)
+- Livejournal
+- LoLProfile
+- lowcygier.pl
+- Marshmallow
+- Massage Anywhere
+- meet me
+- Meta-Wiki (Wikimedia)
+- Mistrzowie
+- Mmorpg
+- MobileGTA.net
+- Mod DB
+- MODX.im
+- Moto Trip
+- Motokiller
+- Moxfield
+- Muck Rack
+- my_instants
+- MyBuilder
+- myfitnesspal Author
+- myfitnesspal Community
+- myWishBoard
+- N4g
+- nairaland
+- Newgrounds
+- okidoki
+- Patreon
+- PCPartPicker
+- Peerlist
+- Peing
+- Pewex
+- Piekielni
+- PinkBike
+- Playstation Network
+- Plink
+- postcrossing
+- Producthunt
+- Prose
+- QUEER PL
+- Quizlet
+- Quora
+- Raddle.me
+- Rant.li
+- redbubble
+- Reddit
+- Refsheet
+- Researchgate
+- RoutineHub
+- RumbleChannel
+- RumbleUser
+- RuneScape
+- RuTracker.org
+- Scammer.info
+- sentimente
+- Showup.tv
+- shutterstock
+- skeb
+- Slant
+- soc.citizen4.eu
+- solo.to
+- Sourceforge
+- speedrun
+- SPOJ
+- sporcle
+- StackShare
+- SteamGifts
+- Steemit
+- steller
+- Substack
+- sukebei.nyaa.si
+- tabletoptournament
+- Tanuki.pl
+- TF2 Backpack Examiner
+- theguardian
+- Tindie
+- Topmate
+- toyhou.se
+- trakt
+- tripadvisor
+- TruckersMP
+- Truth Social
+- TryHackMe
+- Tryst
+- tunefind
+- Twitch
+- twoplustwo
+- Udemy
+- Unlisted Videos
+- unsplash
+- VirusTotal
+- Vmst.io (Mastodon Instance)
+- Voices.com
+- vsco
+- Weasyl
+- Weblancer
+- Weblate
+- weheartit
+- Weibo
+- X
+- Xbox Gamertag
+- youpic
+- Znanija

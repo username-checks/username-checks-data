@@ -1,0 +1,6731 @@
+{
+ "date": "2026-12-22",
+ "results": [
+  {
+   "name": "247sports",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "35photo",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "3dtoday",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "7cup",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "7dach",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "about.me",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ACF",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "AdmireMe.VIP",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "adultism",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ADVFN",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "akniga",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "alik",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Alura",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Ameblo",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "AmericanThinker",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "AniList",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Anime-Planet",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Aparat",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Apex Legends",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "appian Community",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Arch Linux GitLab",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ArchWiki",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Arduino (Forum)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Arduino (Project Hub)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "are.na",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ArmorGames",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Arsmate",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Artbreeder",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ArtStation",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "asciinema",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "AtCoder",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "au.ru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Audiojungle",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Avid Community",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "babepedia",
+   "verdict": "blocked",
+   "known": [
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "BabyPips",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Bandcamp",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bandlab",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "bblog_ru",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "BDSMLR",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "bdsmsingles",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Beacons",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Behance",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Bentbox",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "BiggerPockets",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "BIGO Live",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bimpos",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bio Site",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bio Sites",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "biolink",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bit.ly",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bitbucket",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bitchute",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Blipfoto",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Blogger",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "blogi.pl",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Blogmarks",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Blogspot",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Bluesky Domain as User",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bluesky Username",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "BoardGameGeek",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bookcrossing",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Booknode",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Boosty",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Booth",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Brickset",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bugcrowd",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Bunpro",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Buy Me a Coffee",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "BuzzFeed",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "cafecito",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Calendy",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Cameo",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Carbonmade",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Career.habr",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "carrd.co",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "CastingCallClub",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "CD-Action",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "cda.pl",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Cent",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "cfx.re",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "championat",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Chamsko",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "chatango.com",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "CHEEZburger",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Chess.com",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Chocolatey",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Choko.Link",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Chomikuj.pl",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Chyoa",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "clarity.fm",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Cloudflare",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Clubhouse",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "cnet",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Coda",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Codeberg",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Codecademy",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Codecanyon",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "CodeChef",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Codeforces",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "codementor",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "CodePen",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Coderwall",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "CodeSandbox",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Codewars",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "COLOURlovers",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Commudle",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Community Adobe",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "coroflot",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Coub",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Couchsurfing",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "cowboys4angels",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Cracked",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "crevado",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Cropty",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Crowdin",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "CTAN",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Cults3D",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Cytoid",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Daily Kos",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Dailymotion",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "darudar",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "dateinasia",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "datezone",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Dating.ru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Demotywatory",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "depop",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Designs99",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Designspriation",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "destream",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "dev.to",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "DeviantArt",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "devRant",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "DFG",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Diablo",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "DIBIZ",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "DigitalOcean",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Digitalspy",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "diigo",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Discogs",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Discord (Invite)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Discord (User)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Discourse",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "discuss.elastic.co",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Disqus",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Docker Hub (Organization)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Docker Hub (User)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Dojoverse",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "domestika.org",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "donate.stream",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Donatello",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Donatik",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Donation Alerts",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "DonationPay",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Donatty",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Donorbox",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "dot.cards",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Dota2.ru",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "DOTAFire",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "DOU",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Douban",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Dribbble",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "DRIVE2.RU",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Droners",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Duolingo",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "easyen",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "eBaumsWorld",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "eBay",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "ebay_stores",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Electrobel",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "EPORNER",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Etoro",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Etsy",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Evolution CMS",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Expressional.social (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Fabswingers",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Facebook",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "FACEIT",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Faktopedia",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "FanCentro",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Fandom",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Fansly",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Federated.press (Mastodon Instance)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Figma",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Filmot Channel Search",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Filmot Unlisted Videos",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Filmweb",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "fine_art_america",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Fiverr",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "FL.ru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Flickr",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Flightradar24",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Flipboard",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "flowcode",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Fodors Forum",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Folkd",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Fortnite Tracker",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Fosstodon.org (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "fotka",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Fotki",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Fotolog Archived Profile",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Foursquare",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Fragment",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "freeCodeCamp",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Freelance.RU",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Freelance.ua",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Freelancehunt (Employer)",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Freelancehunt (Freelancer)",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Freelancer",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "freesound",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "FriendFinder",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "FriendFinder-X",
+   "verdict": "broken",
+   "known": [
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Fur Affinity",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Gab",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Game Jolt",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Gamer DVR",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Gamespot",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "GamesRadar",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Garmin Connect",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "GDBrowser",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "GeeksForGeeks",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Genius (Artist)",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Genius (User)",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Geocaching",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Gettr",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Giphy (Channel)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Gitea",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Gitee",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "GitHub (Gists)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "GitHub (User)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "GitLab",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Globalvoices",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "gloria.tv",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "GNOME (GitLab)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "GNOME (Shell Extensions)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Gofundme",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "GOG",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Goodgame_Russia",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "GoodReads",
+   "verdict": "broken",
+   "known": [
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Google Scholar",
+   "verdict": "blocked",
+   "known": [
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "GooglePlayStore",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "gpodder.net",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "grandprof",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Graphics.social (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Gravatar",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Greasy Fork",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "GTAinside.com",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "gumroad",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habbo.com",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habbo.com.br",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habbo.com.tr",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habbo.de",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habbo.es",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habbo.fi",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Habbo.fr",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habbo.it",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habbo.nl",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Habr (Q&A)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habr (User)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Habtium",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hack MD",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hackaday.io",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HackAdvisor",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hacker News",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "hackerearth",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hackernoon",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HackerOne",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HackerRank",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "hackrocks",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hackster",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "hamaha",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hanime",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Hashnode",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hcommons.social (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Heylink",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HiHello",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Holopin",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Home Design 3D",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HomeDesign3D",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hometech.social (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "hoo.be",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Hostux.social (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Houzz",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HSX",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HubPages",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "HudsonRock",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HuggingFace",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "HulkShare",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "icq-chat",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "IFTTT",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ifunny",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "igromania",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ILGM Growers Forum",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ilovegrowingmarijuana",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "imagefap",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ImageShack",
+   "verdict": "broken",
+   "known": [
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Imgflip",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "iMGSRC.RU",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Imgur",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Immunefi",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "inaturalist",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Independent academia",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "InkBunny",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "InsaneJournal",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Instagram",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Instagram (Imginn)",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Instagram_archives",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Instapaper",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Instructables",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Internet Archive User Contribution Search",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Internet Archive Username Mentions",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "interpals",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Intigriti",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Issuu",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "itch.io",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ItemFix",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "JapanDict",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "JBZD",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "jeja.pl",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Jeuxvideo",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Jigsawplanet",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Joe Monster",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "JSFiddle",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Justforfans",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Kaggle",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "kashipara",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Keybase",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Kick",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Kickstarter",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "kik",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "KnowYourMeme",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Ko-Fi",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "komi",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Kongregate",
+   "verdict": "broken",
+   "known": [
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Kwai",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "kwejk.pl",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Kwork",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Laracast",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Last.fm",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Launchpad",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "LeakIX",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Learn CW Online",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "LeetCode",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Lemon8",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Lesswrong",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Letterboxd",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "LevelBlue",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Liberapay",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "LibraryThing",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Libretooth.gr (Mastodon Instance)",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "lichess.org",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "LINE",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Linktree",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "linux.org.ru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "LiveJasmin",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Livejournal",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "livemaster.ru",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "lobste.rs",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "LoLProfile",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Lor.sh (Mastodon Instance)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "lowcygier.pl",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Magix",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Magnific",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Malpedia Actors",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ManifoldMarkets",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "many.link",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "MapMyTracks",
+   "verdict": "working",
+   "known": [
+    "error",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mapstodon.space (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Maroc_nl",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Marshmallow",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Martech",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Massage Anywhere",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "masto.ai",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Masto.nyc (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon API",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-101010.pl",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-C.IM",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-Chaos.social",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-Defcon",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-mastodon",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-meow.social",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-mstdn.io",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-rigcz.club",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-social_tchncs",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon-Toot.Community",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodon.online",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mastodonbooks.net (Mastodon Instance)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "MAX",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "MCUUID (Minecraft)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Medium",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "meet me",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Meta-Wiki (Wikimedia)",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "metacritic",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Microsoft Learn",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Minds",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Minecraft List",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "mintme",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mistrzowie",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Mix",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mixcloud",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mixi",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mixlr",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mmorpg",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "MobileGTA.net",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Mod DB",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "MODX.im",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Monkeytype",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Moto Trip",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Motokiller",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Moxfield",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "mssg.me",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Muck Rack",
+   "verdict": "blocked",
+   "known": [
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Musician.social (Mastodon Instance)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "musictraveler",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "MUYZORRAS",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "my_instants",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "MyAnimeList",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "MyBuilder",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "myfitnesspal Author",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "myfitnesspal Community",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "MyLot",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "MYM",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "MyNickname",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "MySpace",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "myWishBoard",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "N4g",
+   "verdict": "blocked",
+   "known": [
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "naija_planet",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "nairaland",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "NaturalNews",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Naver",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Neocities",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Newgrounds",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "newmeet",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Nifty Gateway",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Nightbot",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Nih Buat Jajan",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Nitecrew (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "nnru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "NotABug",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Note",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "npm",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Odysee",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "oglaszamy24h.pl",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ok.ru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "okidoki",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "omg.lol",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "OP.GG",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Open Game Art",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Opencollective",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "OpenSource",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "OpenStreetMap",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "OpenStreetMap Wiki",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Oper.ru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Origins.Habbo.com",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Origins.Habbo.com.br",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Origins.Habbo.es",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "osu!",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "palnet",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Paltalk",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Paragraph",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Parler",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Parler archived posts",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Parler archived profile",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pastebin",
+   "verdict": "working",
+   "known": [
+    "error",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "patch",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "PatientsLikeMe",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Patreon",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Patriots Win",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Patronite",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Paypal",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "PayPal Business",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "PayPal.Me",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "PCPartPicker",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Peerlist",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Peing",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "PentesterLab",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Peoople (Creator)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Peoople (Influencer)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Peoople (Star)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Peoople (Unicorn)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Periscope",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pewex",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Picsart",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "picturepush.com",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Piekielni",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Pikabu",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pillowfort",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "PinkBike",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Pinterest",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "pixelfed.social",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Planoly",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Playstation Network",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Plink",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Plurk",
+   "verdict": "broken",
+   "known": [
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Poe.com",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pokec",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "pokemonshowdown",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Polarsteps",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Polchat.pl",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Poll Everywhere",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "polygon",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "popl",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pornhub (Model)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pornhub (Pornstar)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pornhub (User)",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Poshmark",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "postcrossing",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Poweredbygay.social (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pr0gramm",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pravda.me",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Privacy Guides",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Producthunt",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "PromoDJ",
+   "verdict": "working",
+   "known": [
+    "found",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pronouns.page",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Pronouny",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Prose",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "prv.pl",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "pypi",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "QUEER PL",
+   "verdict": "blocked",
+   "known": [
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Quizlet",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Quora",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Raddle.me",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Rant.li",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Rarible",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "redbubble",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Reddit",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "RedGIFs",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Refsheet",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Replit",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Researchgate",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "ResidentAdvisor",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "resumes_actorsaccess",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ReverbNation",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Revolut",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "risk.ru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Roberts Space Industries",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Roblox",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Rottentomatoes",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "RoutineHub",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "rsi",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ru_123rf",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "RubyGems.org",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "RumbleChannel",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "RumbleUser",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "RuneScape",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "RuTracker.org",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "ruVoIP.net",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Salon24",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Scammer.info",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Scored",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "ScoutWiki",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Scratch",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Scribd (Document)",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Searchengines",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "secure_donation",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Seneporno",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "sentimente",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "SEOClerks",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Sepia Search (PeerTube)",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "sessionize.com",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "setlist.fm",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "SFD",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Shesfreaky",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Shikimori",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "shopify",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "shor.by",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Showup.tv",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "shutterstock",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "SimplePlanes",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "skeb",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "SlackHoles",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Slant",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Slashdot",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "slides",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Slideshare",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "SmashRun",
+   "verdict": "broken",
+   "known": [
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "SmugMug",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "smule",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Snapchat",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "soc.citizen4.eu",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "social.bund.de",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "sofurry",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "solo.to",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "SoundCloud",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Soup",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Sourceforge",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "SoylentNews",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Speaker Deck",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "speedrun",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "SPOJ",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "sporcle",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Sports Tracker",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Spotify",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "StackOverflow",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "StackShare",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "stats.fm",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Statuspage",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Steam",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "SteamGifts",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Steemit",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "steller",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "StoryCorps",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Strava",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "StreamElements",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "StreamLabs",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Stripchat",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Subscribestar",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Substack",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "sukebei.nyaa.si",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Suzuri",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "szmer.info",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "tabletoptournament",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "TamTam",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tanuki.pl",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "TAPiTAG",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tappy",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Taringa",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Taringa Archived Profile",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "taskrabbit",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Teamtreehouse",
+   "verdict": "broken",
+   "known": [
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Teespring",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Teknik",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Telegram",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Teletype",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tellonym",
+   "verdict": "working",
+   "known": [
+    "error",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tenor",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "TETR.IO",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "TF2 Backpack Examiner",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "The Gateway Pundit",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "theguardian",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "themeforest",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Thetattooforum",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "thoughts",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Threads",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "TikTok",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tilde.zone (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tinder",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tindie",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "TipeeeStream",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tistory",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tooting.ch (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Topcoder",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Topmate",
+   "verdict": "blocked",
+   "known": [
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "toyhou.se",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "TradingView",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "trakt",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "TRAKTRAIN",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Trello",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "tripadvisor",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "TruckersMP",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "TruckersMP.Ru",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Truth Social",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "TryHackMe",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Tryst",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "tumblr",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "tunefind",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Tweetapus",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Twitcast",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Twitch",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Twitter archived profile",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Twitter archived tweets",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "twoplustwo",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "twpro",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Udemy",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "UEF CONNECT",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Ultimate Guitar",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Ultras Diary",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Unlisted Videos",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "unsplash",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Untappd",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "USA Life",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "utip.io",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "uwu.ai",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Uwumarket",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "vapenews",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Venmo",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Vero",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "vibilagare",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "VideoHive",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "VIEWBUG",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Vimeo",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Vine",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "VIP-blog",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "VirusTotal",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "visnesscard",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Vivino",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "VK",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Vkl.world (Mastodon Instance)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "VLR",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Vmst.io (Mastodon Instance)",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Voice123",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Voices.com",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "vsco",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "VseTop",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "W3Schools",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wakatime",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Warmerise",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Warpcast",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "warriorforum",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "WatchMeMore",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Watchmyfeed",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wattpad",
+   "verdict": "working",
+   "known": [
+    "not_found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "waytohey",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Weasyl",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Weblancer",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Weblate",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "weebly",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "wego",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "weheartit",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Weibo",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "WeTransfer",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wikidot",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wikimapia",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wikipedia",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wimkin-PublicProfile",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wireclub",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wishlistr",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wix",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "wordnik",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "WordPress.com (Deleted)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "WordPress.com (Private)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "WordPress.com (Public)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "WordPress.org (Forums)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "WordPress.org (Profiles)",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wowhead",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "write.as",
+   "verdict": "working",
+   "known": [
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Wykop",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "X",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Xakep.ru",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Xanga",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Xbox Gamertag",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "xHamster",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Xing",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "XNXX",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "XVideos",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Yahoo! JAPAN Auction",
+   "verdict": "broken",
+   "known": [
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "yapishu",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Yazawaj",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "YesWeHack",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "YouNow",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "youpic",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "YouTube Channel",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "YouTube User",
+   "verdict": "working",
+   "known": [
+    "found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "YouTube User2",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Zbiornik",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Zenn",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Zepeto",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "zhihu",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Zillow",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "zmarsa.com",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Znanija",
+   "verdict": "blocked",
+   "known": [
+    "error",
+    "error"
+   ],
+   "fake": "error"
+  },
+  {
+   "name": "Zomato",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "zoomitir",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Военное обозрение",
+   "verdict": "working",
+   "known": [
+    "found",
+    "found"
+   ],
+   "fake": "not_found"
+  },
+  {
+   "name": "Чатовка.net",
+   "verdict": "broken",
+   "known": [
+    "not_found",
+    "not_found"
+   ],
+   "fake": "not_found"
+  }
+ ]
+}
