@@ -1,10 +1,10 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-28",
  "summary": {
   "sites": 755,
-  "working": 466,
-  "blocked": 181,
-  "broken": 108,
+  "working": 454,
+  "blocked": 189,
+  "broken": 112,
   "false_positive": 0
  },
  "results": [
@@ -501,12 +501,12 @@
   },
   {
    "name": "blogi.pl",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "not_found"
+    "error",
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Blogmarks",
@@ -519,12 +519,12 @@
   },
   {
    "name": "Blogspot",
-   "verdict": "blocked",
+   "verdict": "working",
    "known": [
-    "error",
-    "error"
+    "found",
+    "found"
    ],
-   "fake": "error"
+   "fake": "not_found"
   },
   {
    "name": "Bluesky Domain as User",
@@ -1175,7 +1175,7 @@
     "found",
     "found"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "DeviantArt",
@@ -1695,12 +1695,12 @@
   },
   {
    "name": "FL.ru",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "found"
+    "error",
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Flickr",
@@ -1798,7 +1798,7 @@
     "found",
     "found"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Foursquare",
@@ -1952,10 +1952,10 @@
   },
   {
    "name": "Garmin Connect",
-   "verdict": "working",
+   "verdict": "broken",
    "known": [
     "not_found",
-    "found"
+    "not_found"
    ],
    "fake": "not_found"
   },
@@ -2258,7 +2258,7 @@
     "found",
     "found"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Habbo.fi",
@@ -2285,7 +2285,7 @@
     "found",
     "found"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Habbo.nl",
@@ -2294,7 +2294,7 @@
     "found",
     "found"
    ],
-   "fake": "error"
+   "fake": "not_found"
   },
   {
    "name": "Habr (Q&A)",
@@ -2495,12 +2495,12 @@
   },
   {
    "name": "Hometech.social (Mastodon Instance)",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "found"
+    "error",
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "hoo.be",
@@ -2566,12 +2566,12 @@
   },
   {
    "name": "HulkShare",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "found"
+    "error",
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "icq-chat",
@@ -2708,12 +2708,12 @@
   },
   {
    "name": "InsaneJournal",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "not_found"
+    "error",
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Instagram",
@@ -2885,9 +2885,9 @@
   },
   {
    "name": "Justforfans",
-   "verdict": "working",
+   "verdict": "broken",
    "known": [
-    "found",
+    "not_found",
     "not_found"
    ],
    "fake": "not_found"
@@ -2957,10 +2957,10 @@
   },
   {
    "name": "Ko-Fi",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "found"
+    "error",
+    "error"
    ],
    "fake": "not_found"
   },
@@ -2992,10 +2992,10 @@
   },
   {
    "name": "kwejk.pl",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "found"
+    "error",
+    "error"
    ],
    "fake": "not_found"
   },
@@ -3451,7 +3451,7 @@
     "not_found",
     "not_found"
    ],
-   "fake": "error"
+   "fake": "not_found"
   },
   {
    "name": "MAX",
@@ -3469,7 +3469,7 @@
     "found",
     "found"
    ],
-   "fake": "error"
+   "fake": "not_found"
   },
   {
    "name": "Medium",
@@ -3697,10 +3697,10 @@
   },
   {
    "name": "MUYZORRAS",
-   "verdict": "working",
+   "verdict": "broken",
    "known": [
-    "found",
-    "found"
+    "not_found",
+    "not_found"
    ],
    "fake": "not_found"
   },
@@ -4118,7 +4118,7 @@
    "verdict": "working",
    "known": [
     "found",
-    "found"
+    "error"
    ],
    "fake": "not_found"
   },
@@ -4129,13 +4129,13 @@
     "found",
     "found"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Pastebin",
    "verdict": "working",
    "known": [
-    "error",
+    "found",
     "found"
    ],
    "fake": "not_found"
@@ -4312,11 +4312,11 @@
   },
   {
    "name": "picturepush.com",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found"
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Piekielni",
@@ -4571,12 +4571,12 @@
   },
   {
    "name": "PromoDJ",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
+    "error",
     "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Pronouns.page",
@@ -4607,19 +4607,19 @@
   },
   {
    "name": "prv.pl",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "found"
+    "error",
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "pypi",
-   "verdict": "broken",
+   "verdict": "working",
    "known": [
     "not_found",
-    "not_found"
+    "found"
    ],
    "fake": "not_found"
   },
@@ -4705,12 +4705,12 @@
   },
   {
    "name": "Refsheet",
-   "verdict": "blocked",
+   "verdict": "broken",
    "known": [
-    "error",
-    "error"
+    "not_found",
+    "not_found"
    ],
-   "fake": "error"
+   "fake": "not_found"
   },
   {
    "name": "Replit",
@@ -4909,12 +4909,12 @@
   },
   {
    "name": "ScoutWiki",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "found"
+    "error",
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Scratch",
@@ -4968,7 +4968,7 @@
     "error",
     "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "SEOClerks",
@@ -4983,7 +4983,7 @@
    "name": "Sepia Search (PeerTube)",
    "verdict": "working",
    "known": [
-    "not_found",
+    "found",
     "found"
    ],
    "fake": "not_found"
@@ -5508,7 +5508,7 @@
    "verdict": "working",
    "known": [
     "found",
-    "found"
+    "error"
    ],
    "fake": "not_found"
   },
@@ -5799,12 +5799,12 @@
   },
   {
    "name": "TruckersMP.Ru",
-   "verdict": "working",
+   "verdict": "blocked",
    "known": [
-    "found",
-    "found"
+    "error",
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Truth Social",
@@ -5871,10 +5871,10 @@
   },
   {
    "name": "Twitch",
-   "verdict": "blocked",
+   "verdict": "working",
    "known": [
-    "error",
-    "error"
+    "found",
+    "found"
    ],
    "fake": "not_found"
   },
@@ -5883,9 +5883,9 @@
    "verdict": "working",
    "known": [
     "found",
-    "found"
+    "error"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "Twitter archived tweets",
@@ -5894,7 +5894,7 @@
     "found",
     "found"
    ],
-   "fake": "not_found"
+   "fake": "error"
   },
   {
    "name": "twoplustwo",
@@ -6000,7 +6000,7 @@
    "verdict": "working",
    "known": [
     "found",
-    "found"
+    "not_found"
    ],
    "fake": "not_found"
   },
@@ -6353,10 +6353,10 @@
   },
   {
    "name": "Wikimapia",
-   "verdict": "broken",
+   "verdict": "working",
    "known": [
-    "not_found",
-    "not_found"
+    "found",
+    "found"
    ],
    "fake": "not_found"
   },
@@ -6485,12 +6485,12 @@
   },
   {
    "name": "X",
-   "verdict": "blocked",
+   "verdict": "working",
    "known": [
-    "error",
-    "error"
+    "found",
+    "found"
    ],
-   "fake": "error"
+   "fake": "not_found"
   },
   {
    "name": "Xakep.ru",
@@ -6517,14 +6517,14 @@
     "error",
     "error"
    ],
-   "fake": "error"
+   "fake": "not_found"
   },
   {
    "name": "xHamster",
-   "verdict": "working",
+   "verdict": "broken",
    "known": [
-    "found",
-    "found"
+    "not_found",
+    "not_found"
    ],
    "fake": "not_found"
   },
@@ -6718,10 +6718,10 @@
   },
   {
    "name": "Военное обозрение",
-   "verdict": "working",
+   "verdict": "broken",
    "known": [
-    "found",
-    "found"
+    "not_found",
+    "not_found"
    ],
    "fake": "not_found"
   },

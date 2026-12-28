@@ -1,13 +1,13 @@
-# Verification report, 2026-12-22
+# Verification report, 2026-12-28
 
 Tested 755 sites from a GitHub Actions runner. Each site was checked with up to two
 known accounts from its `known` list and one invented username.
 
 | Result | Sites | Meaning |
 |---|---|---|
-| Working | 466 | a known account was found and the invented name was not |
-| Blocked | 181 | the site refused every request from this network (403, 429, timeout). The rule may still work elsewhere |
-| Broken | 108 | the site answered but no known account was found. The rule or the known accounts need fixing |
+| Working | 454 | a known account was found and the invented name was not |
+| Blocked | 189 | the site refused every request from this network (403, 429, timeout). The rule may still work elsewhere |
+| Broken | 112 | the site answered but no known account was found. The rule or the known accounts need fixing |
 | False positive | 0 | the invented username was reported as found. Do not trust this rule |
 
 One run from one network is not a verdict. Sites block data-centre addresses, rate limit and time out,
@@ -42,6 +42,7 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Foursquare
 - FriendFinder-X
 - Game Jolt
+- Garmin Connect
 - Giphy (Channel)
 - GNOME (GitLab)
 - GoodReads
@@ -53,6 +54,7 @@ and results change from run to run. Nothing is removed from the data on the stre
 - igromania
 - ImageShack
 - Instagram
+- Justforfans
 - Kongregate
 - Last.fm
 - livemaster.ru
@@ -71,6 +73,7 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Mixi
 - Musician.social (Mastodon Instance)
 - musictraveler
+- MUYZORRAS
 - MYM
 - naija_planet
 - newmeet
@@ -91,7 +94,7 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Poll Everywhere
 - polygon
 - popl
-- pypi
+- Refsheet
 - Scribd (Document)
 - Seneporno
 - setlist.fm
@@ -119,13 +122,14 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Watchmyfeed
 - waytohey
 - wego
-- Wikimapia
 - Wowhead
 - Xakep.ru
+- xHamster
 - Xing
 - Yahoo! JAPAN Auction
 - yapishu
 - Zenn
+- Военное обозрение
 - Чатовка.net
 
 ## Blocked from this runner
@@ -144,7 +148,7 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Beacons
 - Behance
 - biolink
-- Blogspot
+- blogi.pl
 - Bookcrossing
 - Booknode
 - Booth
@@ -176,6 +180,7 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Filmot Channel Search
 - Filmot Unlisted Videos
 - Fiverr
+- FL.ru
 - Flightradar24
 - Fodors Forum
 - Folkd
@@ -196,10 +201,13 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Hackster
 - Hanime
 - Heylink
+- Hometech.social (Mastodon Instance)
 - HubPages
+- HulkShare
 - iMGSRC.RU
 - Immunefi
 - Independent academia
+- InsaneJournal
 - Instagram (Imginn)
 - JapanDict
 - jeja.pl
@@ -207,6 +215,8 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Joe Monster
 - JSFiddle
 - Kickstarter
+- Ko-Fi
+- kwejk.pl
 - Letterboxd
 - LibraryThing
 - Libretooth.gr (Mastodon Instance)
@@ -240,13 +250,16 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Peerlist
 - Peing
 - Pewex
+- picturepush.com
 - Piekielni
 - PinkBike
 - Playstation Network
 - Plink
 - postcrossing
 - Producthunt
+- PromoDJ
 - Prose
+- prv.pl
 - QUEER PL
 - Quizlet
 - Quora
@@ -254,7 +267,6 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Rant.li
 - redbubble
 - Reddit
-- Refsheet
 - Researchgate
 - RoutineHub
 - RumbleChannel
@@ -262,6 +274,7 @@ and results change from run to run. Nothing is removed from the data on the stre
 - RuneScape
 - RuTracker.org
 - Scammer.info
+- ScoutWiki
 - sentimente
 - Showup.tv
 - shutterstock
@@ -289,11 +302,11 @@ and results change from run to run. Nothing is removed from the data on the stre
 - trakt
 - tripadvisor
 - TruckersMP
+- TruckersMP.Ru
 - Truth Social
 - TryHackMe
 - Tryst
 - tunefind
-- Twitch
 - twoplustwo
 - Udemy
 - Unlisted Videos
@@ -307,7 +320,6 @@ and results change from run to run. Nothing is removed from the data on the stre
 - Weblate
 - weheartit
 - Weibo
-- X
 - Xbox Gamertag
 - youpic
 - Znanija
