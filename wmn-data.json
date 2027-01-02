@@ -10436,6 +10436,68 @@
         "Alinka1313"
       ],
       "cat": "social"
+    },
+    {
+      "name": "Brunch",
+      "uri_check": "https://brunch.co.kr/@{account}",
+      "e_code": 200,
+      "e_string": "브런치",
+      "m_string": "",
+      "m_code": 404,
+      "known": [
+        "brunch"
+      ],
+      "cat": "blog"
+    },
+    {
+      "name": "Baekjoon",
+      "uri_check": "https://acmicpc.net/user/{account}",
+      "e_code": 200,
+      "e_string": "<title>로그인</title>",
+      "m_string": "<title>Baekjoon Online Judge</title>",
+      "m_code": 404,
+      "known": [
+        "blue"
+      ],
+      "cat": "coding"
+    },
+    {
+      "name": "Inflearn",
+      "uri_check": "https://inflearn.com/users/@{account}",
+      "e_code": 200,
+      "e_string": "Inflearn",
+      "m_string": "",
+      "m_code": 404,
+      "known": [
+        "inflearn"
+      ],
+      "cat": "misc"
+    },
+    {
+      "name": "Chzzk",
+      "uri_check": "https://api.chzzk.naver.com/service/v1/channels/{account}",
+      "uri_pretty": "https://chzzk.naver.com/{account}",
+      "e_code": 200,
+      "e_string": "\"channelId\":\"",
+      "m_string": "\"channelName\":\"(알 수 없음)\"",
+      "m_code": 404,
+      "known": [
+        "e12f8c8ed9925b297a496431929bcdb1"
+      ],
+      "cat": "video"
+    },
+    {
+      "name": "OP.GG KR",
+      "uri_check": "https://www.op.gg/summoners/kr/{account}",
+      "e_code": 200,
+      "e_string": "Summoner stats - League of Legends",
+      "m_string": "",
+      "m_code": 404,
+      "known": [
+        "Faker-KR1"
+      ],
+      "cat": "gaming"
     }
+
   ]
 }
